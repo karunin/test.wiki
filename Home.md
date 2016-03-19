@@ -4,6 +4,7 @@ Welcome to the test wiki!
   * ウィルスソフトは一時停止
   * $ git config --global user.name "<ユーザ名>"
   * $ git config --global user.email "<メールアドレス>"
+  * $ git config --global -l # 確認用
 * github アカウント作成（karunin）
 * sshキー作成(git bash上)
   * ssh-keygen

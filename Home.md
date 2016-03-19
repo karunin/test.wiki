@@ -8,13 +8,14 @@ Welcome to the test wiki!
   * $ git config --global alias.co checkout # エイリアス設定
   * $ git config --global alias.b branch
   * $ git config --global alias.s status
-  * $ git config --global -l # 確認用
+  * $ git config --global -l # 設定確認用
 * github アカウント作成（karunin）
 * sshキー作成(git bash上)
   * ssh-keygen
   * エンターキー3回
   * 登録した公開鍵をアカウントに追加
     * $ clip < ~/.ssh/id_rsa.pub
+  * $ ssh -T git@github.com # 接続テスト用
 * gitリポジトリ作成
 ```ruby
 mkdir test

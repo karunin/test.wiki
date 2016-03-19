@@ -8,6 +8,8 @@ Welcome to the test wiki!
   * 登録した公開鍵をアカウントに追加
 * リポジトリ作成
 ```ruby
+mkdir test
+cd test
 echo "# test" >> README.md
 git init
 git add README.md

@@ -12,6 +12,6 @@ echo "# test" >> README.md
 git init
 git add README.md
 git commit -m "first commit"
-git remote add origin https://github.com/karunin/test.git
+git remote add origin git@github.com:karunin/test.git
 git push -u origin master # -uは次回から git push だけで勝手に origin master で push してくれる。
 ```

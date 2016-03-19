@@ -1,12 +1,16 @@
 Welcome to the test wiki!
 
 * git for windowsインストール（git version2.7.4.windows.1）
+  * ウィルスソフトは一時停止
+  * $ git config --global user.name "<ユーザ名>"
+  * $ git config --global user.email "<メールアドレス>"
 * github アカウント作成（karunin）
 * sshキー作成(git bash上)
   * ssh-keygen
   * エンターキー3回
   * 登録した公開鍵をアカウントに追加
-* リポジトリ作成
+    * $ clip < ~/.ssh/id_rsa.pub
+* gitリポジトリ作成
 ```ruby
 mkdir test
 cd test
